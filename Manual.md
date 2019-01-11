@@ -1,10 +1,10 @@
-# Manual    
-[vilmas_pipeline]()  
-[]()
-[]()
-[]()
-### Name  
-vilmas_pipeline  
+## Manuals    
+* [vilmas_pipeline](#vilmas_pipeline)  
+* [angsd](#angsd)  
+* [fst](#fst)  
+* [make_plot](#make_plot)  
+
+## vilmas_pipeline  
 
 ### Usage  
 **vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpsift] [--clean] [--done]  
@@ -37,8 +37,9 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 -p/--done                 Add an empty file to mark the directory as done.  
 ``` 
 ## Utility scripts  
-### Name  
-angsd.py  
+Additional scripts to the pipeline that can be used to calculate Fst statistics and plot the results.  
+
+## angsd    
 
 ### Usage  
 **angsd.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
@@ -62,8 +63,7 @@ Fst statistics using BAM file from the SAMtools step as input. Uses genotype lik
 
 -c/--clean                Remove tmp files.
 ``` 
-### Name  
-fst.py  
+## fst    
 
 ### Usage  
 **fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
@@ -84,8 +84,7 @@ Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff
 
 -c/--clean                Remove tmp files.
 ``` 
-### Name  
-make_plot.py  
+## make_plot  
 
 ### Usage  
 **make_plot.py** [--inputfile INPUTFILE] [--grep CONTIGNAME]  
