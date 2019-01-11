@@ -11,7 +11,7 @@
 * `--pop1` Directory with individuals from population 1   
 * `--pop2` Directory with individuals from population 2     
 * `--ref` Reference in FASTA format    
-* `--win` Window size    
+* `--window` Window size    
 * `--step` Step size   
 * `--clean` Removes tmp files  
   
