@@ -1,4 +1,3 @@
-## Manual  
 ### Name  
 vilmas_pipeline  
 
