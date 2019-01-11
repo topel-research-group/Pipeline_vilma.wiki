@@ -14,5 +14,5 @@
 * `--window` Window size    
 * `--step` Step size   
 * `--clean` Removes tmp files  
-  
+### Output:  
 ![screen shot 2019-01-11 at 13 24 49](https://user-images.githubusercontent.com/42669709/51033642-5cf6aa80-15a4-11e9-85d6-4f4587073f2e.png)
