@@ -4,7 +4,7 @@
 ![pipeline flowchart 4](https://user-images.githubusercontent.com/42669709/51029414-87416b80-1596-11e9-8179-9fb667575796.png)
 ***
 ### How to use it?  
-* Tutorial  
+* [Tutorial](https://github.com/topel-research-group/Pipeline_vilma/wiki/Tutorial/)  
 * Examples  
 
 ### Information
