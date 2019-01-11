@@ -1,8 +1,13 @@
-
 # Introduction
+**Pipeline that performs bioinformatic analysis including SNP calling, effect prediction and GFF parsing of FASTQ or BAM files.** 
 
-`code`
+![pipeline flowchart 4](https://user-images.githubusercontent.com/42669709/51029414-87416b80-1596-11e9-8179-9fb667575796.png)
+***
+### How to use it?  
+* Tutorial  
+* Examples  
 
-```bash
-$ ls -l
-```
+### Information
+* Description of each step  
+
+
