@@ -1,7 +1,7 @@
 ## Manuals    
 * [vilmas_pipeline](#vilmas_pipeline)  
-* [angsd](#angsd)  
-* [fst](#fst)  
+* [angsd_fst](#angsd_fst)  
+* [vcftools_fst](#vcftools_fst)  
 * [make_plot](#make_plot)  
 
 ## vilmas_pipeline  
@@ -39,10 +39,10 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 ## Utility scripts  
 Additional scripts to the pipeline that can be used to calculate Fst statistics and plot the results.  
 
-## angsd    
+## angsd_fst    
 
 ### Usage  
-**angsd.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
+**angsd_fst.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
 
 ### Description  
 Fst statistics using BAM file from the SAMtools step as input. Uses genotype likelihoods to calculate Fst values, preferred if coverage is low or medium.     
@@ -66,7 +66,7 @@ Fst statistics using BAM file from the SAMtools step as input. Uses genotype lik
 ## fst    
 
 ### Usage  
-**fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
+**vcftools_fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
 
 ### Description  
 Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff step as input.   
