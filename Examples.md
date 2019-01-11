@@ -1,4 +1,4 @@
-# Examples of using the pipeline  
+## Using the program  
 **Input:** FASTQ files  
 `vilmas_pipeline.py --ref Reference.fst --forward *R1*fastq.gz --reverse *R2*fastq.gz --clean`  
 * `--ref` Reference in FASTA format  
