@@ -20,15 +20,15 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 
 -b/--bamfile <BAMFILE>    Path to BAM file.  
 
---gff <GFF FILE>          GFF file.  
+--gff <GFF>               GFF file.  
 
---feature <FEATURE>       Feature for gff parser.  
+--feature <string>        Name of feature for GFF parser, e.g. --feature exon.  
  
 -t/--threads <int>        Number of threads.  
 
--s/--snpsift              Run SnpSift.  
+-s/--snpsift              Run SnpSift, gives a summary of SnpEff results in text format.  
  
--r/--clean                Removes the SAM and BAM files.  
+-r/--clean                Removes the SAM and BAM files but leaves the sorted BAM files.  
 
 -p/--done                 Add an empty file to mark the directory as done.  
 ``` 
@@ -37,10 +37,10 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 angsd.py  
 
 ### Usage  
-**angsd.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOW] [--step STEP] [--clean]  
+**angsd.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
 
 ### Description  
-Fst statistics using BAM file from the SAMtools step as input.  
+Fst statistics using BAM file from the SAMtools step as input. Uses genotype likelihoods to calculate Fst values, preferred if coverage is low or medium.     
 
 ### Optional arguments:
 ```
@@ -65,8 +65,8 @@ fst.py
 **fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
 
 ### Description  
-Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff step as input.  
-
+Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff step as input.   
+ 
 ### Optional arguments:
 ```
 -h/--help                 Show help message and exit.
@@ -75,7 +75,8 @@ Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff
 
 -2/--pop2 <DIRECTORY>     Path to population 2 input directory.
 
---feature <string>        Name of GFF feature if GFF parser was used in previous step.
+--feature <string>        Name of GFF feature if GFF parser was used in previous step and you want to specifically calculate 
+                          Fst statistics on the parsed vcf files.
 
 -c/--clean                Remove tmp files.
 ``` 
@@ -94,5 +95,5 @@ Makes an interactive plot of either the ANGSD csv results or the VCFtools csv re
 
 -i/--inputfile <CSV>      Path to csv input file.
 
--g/--grep <string>        Name of contig name in quotation marks you want to plot.
+-g/--grep <string>        Name of contig name (in quotation marks) that you want to plot.
 ``` 
