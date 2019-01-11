@@ -1,3 +1,8 @@
+# Manual    
+[vilmas_pipeline](vilmas_pipeline)  
+[]()
+[]()
+[]()
 ### Name  
 vilmas_pipeline  
 
