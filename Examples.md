@@ -1,10 +1,13 @@
 ## Using the program  
 **Input:** FASTQ files  
-`vilmas_pipeline.py --ref Reference.fst --forward *R1*fastq.gz --reverse *R2*fastq.gz --clean`  
+`vilmas_pipeline.py --ref Reference.fst --forward *R1*fastq.gz --reverse *R2*fastq.gz --snpsift --clean`  
 * `--ref` Reference in FASTA format  
 * `--forward` Forward reads  
 * `--reverse` Reverse reads  
+* `--snpsift` Creates a summary in text format using the SnpEff output
 * `--clean` Removes tmp files and SAM files
+### Output:  
+![screen shot 2019-01-11 at 16 09 32](https://user-images.githubusercontent.com/42669709/51042175-f2e9ff80-15bb-11e9-829e-d0402868f577.png)
 
 **Fst statistics:** ANGSD  
 `angsd_fst.py --pop1 Pop_1/ --pop2 Pop_2/ --ref Reference.fst --window 5000 --step 1000 --clean`  
@@ -14,6 +17,7 @@
 * `--window` Window size    
 * `--step` Step size   
 * `--clean` Removes tmp files  
+
 ### Output:  
 ![screen shot 2019-01-11 at 13 24 49](https://user-images.githubusercontent.com/42669709/51033642-5cf6aa80-15a4-11e9-85d6-4f4587073f2e.png)
 
