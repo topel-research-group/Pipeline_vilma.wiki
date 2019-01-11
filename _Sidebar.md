@@ -2,7 +2,7 @@
 * [Home](https://github.com/topel-research-group/Pipeline_vilma/wiki)  
 
 ### Usage  
-* [Tutorial](https://github.com/topel-research-group/Pipeline_vilma/wiki/Tutorial)  
+* [Manual](https://github.com/topel-research-group/Pipeline_vilma/wiki/Manual)  
 * [Examples](https://github.com/topel-research-group/Pipeline_vilma/wiki/Examples)  
 
 ### Information  
