@@ -1,4 +1,4 @@
-# Description of each step of the pipeline  
+## Description of each step of the pipeline  
 ![pipeline flowchart 4](https://user-images.githubusercontent.com/42669709/51029414-87416b80-1596-11e9-8179-9fb667575796.png)
 ### Input
 * FASTQ files
