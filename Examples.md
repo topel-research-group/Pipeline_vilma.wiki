@@ -7,7 +7,7 @@
 * `--clean` Removes tmp files and SAM files
 
 **Fst statistics:** ANGSD  
-`angsd.py --pop1 Pop_1/ --pop2 Pop_2/ --ref Reference.fst --window 5000 --step 1000 --clean`  
+`angsd_fst.py --pop1 Pop_1/ --pop2 Pop_2/ --ref Reference.fst --window 5000 --step 1000 --clean`  
 * `--pop1` Directory with individuals from population 1   
 * `--pop2` Directory with individuals from population 2     
 * `--ref` Reference in FASTA format    
