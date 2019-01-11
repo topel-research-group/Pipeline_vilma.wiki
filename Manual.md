@@ -65,7 +65,7 @@ fst.py
 **fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
 
 ### Description  
-Fst statistics using vcf file from the SnpEff step as input.  
+Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff step as input.  
 
 ### Optional arguments:
 ```
@@ -86,7 +86,7 @@ make_plot.py
 **make_plot.py** [--inputfile INPUTFILE] [--grep CONTIGNAME]  
 
 ### Description  
-Makes an interactive plot of either the ANGDS csv results or the VCFtools csv results by specifying the contig you want to plot.  
+Makes an interactive plot of either the ANGSD csv results or the VCFtools csv results by specifying the contig you want to plot. Outputs a html file.  
 
 ### Optional arguments:
 ```
@@ -94,5 +94,5 @@ Makes an interactive plot of either the ANGDS csv results or the VCFtools csv re
 
 -i/--inputfile <CSV>      Path to csv input file.
 
--g/--grep <string>        Name of contig name you want to plot.
+-g/--grep <string>        Name of contig name in quotation marks you want to plot.
 ``` 
