@@ -63,7 +63,7 @@ Fst statistics using BAM file from the SAMtools step as input. Uses genotype lik
 
 -c/--clean                Remove tmp files.
 ``` 
-## fst    
+## vcftools_fst    
 
 ### Usage  
 **vcftools_fst.py** [--pop1 POP1] [--pop2 POP2] [--feature] [--clean] 
