@@ -6,4 +6,4 @@
 * [Examples](https://github.com/topel-research-group/Pipeline_vilma/wiki/Examples)  
 
 ### Information  
-* [Description](https://github.com/topel-research-group/Pipeline_vilma/wiki/Description)
+* [Description](https://github.com/topel-research-group/Pipeline_vilma/wiki/Information)
