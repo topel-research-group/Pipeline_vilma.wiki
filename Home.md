@@ -5,7 +5,7 @@
 ***
 ### How to use it?  
 * [Tutorial](https://github.com/topel-research-group/Pipeline_vilma/wiki/Tutorial/)  
-* [Examples] (https://github.com/topel-research-group/Pipeline_vilma/wiki/Examples)  
+* [Examples](https://github.com/topel-research-group/Pipeline_vilma/wiki/Examples)  
 
 ### Information
 * [Description of each step](https://github.com/topel-research-group/Pipeline_vilma/wiki/Description)  
