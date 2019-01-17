@@ -1,11 +1,12 @@
 ## Using the program  
+# Example 1
 **Input:** FASTQ files  
 `vilmas_pipeline.py --ref Reference.fst --forward *R1*fastq.gz --reverse *R2*fastq.gz --snpsift --clean`  
 * `--ref` Reference in FASTA format  
 * `--forward` Forward reads  
 * `--reverse` Reverse reads  
 * `--snpsift` Creates a summary in text format using the SnpEff output
-* `--clean` Removes tmp files and SAM files
+* `--clean` Removes tmp files and SAM files but keeps the sorted BAM files
 ### Output:  
 ![screen shot 2019-01-11 at 16 09 32](https://user-images.githubusercontent.com/42669709/51042175-f2e9ff80-15bb-11e9-829e-d0402868f577.png)
 
@@ -32,3 +33,21 @@ The tooltip shows the position and Fst value when hovering over a specific colum
 ![screen shot 2019-01-11 at 15 44 30](https://user-images.githubusercontent.com/42669709/51040488-efed1000-15b7-11e9-9867-e3231fcffd8b.png)
 
 ![screen shot 2019-01-11 at 15 44 46](https://user-images.githubusercontent.com/42669709/51040503-f4192d80-15b7-11e9-9b4e-fc33b46d4d91.png)
+
+# Example 2
+**Input:** BAM files  
+`vilmas_pipeline.py --ref Reference.fst --bamfile *.bam --clean`  
+* `--ref` Reference in FASTA format  
+* `--bamfile` BAM files as input, the program will skip the Bowtie2 step  
+* `--clean` Removes tmp files and SAM files but keeps the sorted BAM files
+ 
+**Fst statistics:** VCFtools  
+`vcftools_fst.py --pop1 Pop_1/ --pop2 Pop_2/ --feature exon --clean`  
+* `--pop1` Directory with individuals from population 1   
+* `--pop2` Directory with individuals from population 2 
+* `--feature` Name of GFF feature
+* `--clean` Removes tmp files  
+
+### Output:  
+![screen shot 2019-01-17 at 14 31 16](https://user-images.githubusercontent.com/42669709/51322040-a04d8f00-1a64-11e9-962c-d5b37581546d.png)
+ 
