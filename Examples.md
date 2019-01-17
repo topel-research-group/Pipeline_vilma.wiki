@@ -51,3 +51,4 @@ The tooltip shows the position and Fst value when hovering over a specific colum
 ### Output:  
 ![screen shot 2019-01-17 at 14 31 16](https://user-images.githubusercontent.com/42669709/51322040-a04d8f00-1a64-11e9-962c-d5b37581546d.png)
  
+The plot shows the Fst results when using the gff parsed output. 
