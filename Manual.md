@@ -80,7 +80,11 @@ Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff
 -2/--pop2 <DIRECTORY>     Path to population 2 input directory.
 
 --feature <string>        Name of GFF feature if GFF parser was used in previous step and you want to specifically calculate 
-                          Fst statistics on the parsed vcf files.
+                          Fst statistics on the parsed vcf files.  
+
+-w/--window <int>         Size of window.  
+
+-s/--step <int>           Size of step.  
 
 -c/--clean                Remove tmp files.
 ``` 
