@@ -51,4 +51,16 @@ The tooltip shows the position and Fst value when hovering over a specific colum
 ### Output:  
 ![screen shot 2019-01-17 at 14 31 16](https://user-images.githubusercontent.com/42669709/51322040-a04d8f00-1a64-11e9-962c-d5b37581546d.png)
  
-The plot shows the Fst results when using the gff parsed output. 
+The plot shows the Fst results when using the gff parsed output.  
+
+**Fst statistics:** VCFtools  
+`vcftools_fst.py --pop1 Pop_1/ --pop2 Pop_2/ --window 5000 --step 1000 --clean`  
+* `--pop1` Directory with individuals from population 1   
+* `--pop2` Directory with individuals from population 2 
+* `--window` Window size    
+* `--step` Step size
+* `--clean` Removes tmp files  
+### Output:  
+![screen shot 2019-01-18 at 10 46 41](https://user-images.githubusercontent.com/42669709/51378858-62a54080-1b0e-11e9-81b0-11e454820fe7.png)  
+
+The plot shows the Fst results when using sliding window.  
