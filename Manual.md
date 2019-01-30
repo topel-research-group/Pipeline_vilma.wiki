@@ -42,7 +42,7 @@ Additional scripts to the pipeline that can be used to calculate Fst statistics 
 ## angsd_fst    
 
 ### Usage  
-**angsd_fst.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
+**angsd_fst.py** [--pop1 POP1] [--pop2 POP2] [--ref REFERENCE] [--gff GFF] [--feature FEATURE] [--window WINDOWSIZE] [--step STEPSIZE] [--clean]  
 
 ### Description  
 Fst statistics using BAM file from the SAMtools step as input. Uses genotype likelihoods to calculate Fst values, preferred if coverage is low or medium.     
@@ -56,6 +56,10 @@ Fst statistics using BAM file from the SAMtools step as input. Uses genotype lik
 -2/--pop2 <DIRECTORY>     Path to population 2 input directory.
 
 -f/--ref <FASTA FILE>     Reference file in FASTA format, required.
+
+--gff <GFF>               GFF file.  
+
+--feature <string>        Name of feature for GFF parser, e.g. --feature exon.  
 
 -w/--window <int>         Size of window.
 
