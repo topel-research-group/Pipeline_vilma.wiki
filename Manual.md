@@ -30,9 +30,11 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
  
 -t/--threads <int>        Number of threads. 
 
--e/--snpeff <argument>    Input options for SnpEff, without the '-' before, if the flag is used but no argument is given the 
-                          program will run SnpEff without any options. Otherwise (flag not used): -no-downstream 
-                          -no-upstream -no-intron -no-intergenic -classic. See manual for SnpEff for options.
+-e/--snpeff <argument>    Input options for SnpEff, without the '-' before, if the flag 
+                          is used but no argument is given the program will 
+                          run SnpEff without any options. Otherwise (flag not used): -
+                          no-downstream -no-upstream -no-intron -no-intergenic -classic. 
+                          See manual for SnpEff for options.
 
 -s/--snpsift              Run SnpSift, gives a summary of SnpEff results in text format.  
  
@@ -87,7 +89,8 @@ Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff
 
 -2/--pop2 <DIRECTORY>     Path to population 2 input directory.
 
---feature <string>        Name of GFF feature if GFF parser was used in previous step and you want to specifically calculate 
+--feature <string>        Name of GFF feature if GFF parser was used in previous 
+                          step and you want to specifically calculate 
                           Fst statistics on the parsed vcf files.  
 
 -w/--window <int>         Size of window.  
