@@ -7,7 +7,7 @@
 ## vilmas_pipeline  
 
 ### Usage  
-**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpsift] [--clean] [--done]  
+**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
 
 ### Description  
 A pipeline that performs bioinformatic analysis including SNP calling, effect prediction and GFF parsing of FASTQ or BAM files.  
@@ -28,7 +28,11 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 
 --feature <string>        Name of feature for GFF parser, e.g. --feature exon.  
  
--t/--threads <int>        Number of threads.  
+-t/--threads <int>        Number of threads. 
+
+-e/--snpeff <argument>    Input options for SnpEff, without the '-' before, if the flag is used but no argument is given the 
+                          program will run SnpEff without any options. Otherwise (flag not used): -no-downstream 
+                          -no-upstream -no-intron -no-intergenic -classic. See manual for SnpEff for options.
 
 -s/--snpsift              Run SnpSift, gives a summary of SnpEff results in text format.  
  
