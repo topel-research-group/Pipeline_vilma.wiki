@@ -13,7 +13,7 @@ SAMtools is used for converting SAM files to BAM files if FASTQ files are provid
 The sorted BAM files will be input to the BCFtools step. This step will run bcftools mpileup, which generates genotype likelihoods, bcftools call for SNP calling and bcftools filter to filter the results. 
 
 ### SnpEff  
-This step includes annotating the results from the SNP calling in previous step, effect prediction and optional GFF parsing. This step will output bgzipped vcf files. SnpEff will also give you a summary of the results in a html file.    
+This step includes annotating the results from the SNP calling in previous step, effect prediction and optional GFF parsing. This step will output bgzipped vcf files. [SnpEff](http://snpeff.sourceforge.net/SnpEff_manual.html#cmdline) will also give you a summary of the results in a html file. Options for running the program can be specified using the `--snpeff` flag, for more information about the flag, visit the [Manual](https://github.com/topel-research-group/Pipeline_vilma/wiki/Manual) page.     
 
 ### SnpSift  
 Optional step. This step will filter the vcf output from previous step and make a text summary, possibly viewed in excel or similar. 
