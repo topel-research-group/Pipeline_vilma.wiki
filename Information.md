@@ -2,7 +2,8 @@
 ![pipeline flowchart 4](https://user-images.githubusercontent.com/42669709/51029414-87416b80-1596-11e9-8179-9fb667575796.png)
 ### Input
 * FASTQ files
-* BAM files  
+* BAM files
+* Sorted BAM files  
 ### Bowtie2
 If the input are FASTQ files the program will run Bowtie2 build to build an index using a reference FASTA file that is provided when running the program. Then it will run Bowtie2 align to map the reads against the reference and save the information in a SAM file. The pipeline expects paired reads.  
 
