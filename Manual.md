@@ -7,7 +7,7 @@
 ## vilmas_pipeline  
 
 ### Usage  
-**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
+**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--sortbam SORTED BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
 
 ### Description  
 A pipeline that performs bioinformatic analysis including SNP calling, effect prediction and GFF parsing of FASTQ or BAM files.  
@@ -23,6 +23,9 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 -R/--reverse <FASTQ FILE> Path to reverse FASTQ file/files.  
 
 -b/--bamfile <BAMFILE>    Path to BAM file.  
+
+--sortbam <SORTED BAMFILE>Path to sorted BAM file. The program assumes that the file name include "*sorted.bam". 
+                          If used, the program skips the sorting step and jumps to BCFtools for SNPcalling.
 
 --gff <GFF>               GFF file.  
 
