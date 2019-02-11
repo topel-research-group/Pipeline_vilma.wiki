@@ -14,36 +14,37 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 
 ### Optional arguments:
 ```
--h/--help                 Show help message and exit.  
+-h/--help                   Show help message and exit.  
 
--f/--ref <FASTA FILE>     Reference file in FASTA format, required.  
+-f/--ref <FASTA FILE>       Reference file in FASTA format, required.  
 
--F/--forward <FASTQ FILE> Path to forward FASTQ file/files.   
+-F/--forward <FASTQ FILE>   Path to forward FASTQ file/files.   
  
--R/--reverse <FASTQ FILE> Path to reverse FASTQ file/files.  
+-R/--reverse <FASTQ FILE>   Path to reverse FASTQ file/files.  
 
--b/--bamfile <BAMFILE>    Path to BAM file.  
+-b/--bamfile <BAMFILE>      Path to BAM file.  
 
---sortbam <SORTED BAMFILE>Path to sorted BAM file. The program assumes that the file name include "*sorted.bam". 
-                          If used, the program skips the sorting step and jumps to BCFtools for SNPcalling.
+--sortbam <SORTED BAMFILE>  Path to sorted BAM file. The program assumes that the file 
+                            name include "*sorted.bam". If used, the program skips 
+                            the sorting step and jumps to BCFtools for SNPcalling.
 
---gff <GFF>               GFF file.  
+--gff <GFF>                 GFF file.  
 
---feature <string>        Name of feature for GFF parser, e.g. --feature exon.  
+--feature <string>          Name of feature for GFF parser, e.g. --feature exon.  
  
--t/--threads <int>        Number of threads. 
+-t/--threads <int>          Number of threads. 
 
--e/--snpeff <argument>    Input options for SnpEff, without the '-' before, if the flag 
-                          is used but no argument is given the program will 
-                          run SnpEff without any options. Otherwise (flag not used): -
-                          no-downstream -no-upstream -no-intron -no-intergenic -classic. 
-                          See manual for SnpEff for options.
+-e/--snpeff <argument>      Input options for SnpEff, without the '-' before, if the flag 
+                            is used but no argument is given the program will 
+                            run SnpEff without any options. Otherwise (flag not used): -
+                            no-downstream -no-upstream -no-intron -no-intergenic -classic. 
+                            See manual for SnpEff for options.
 
--s/--snpsift              Run SnpSift, gives a summary of SnpEff results in text format.  
+-s/--snpsift                Run SnpSift, gives a summary of SnpEff results in text format.  
  
--r/--clean                Removes the SAM and BAM files but leaves the sorted BAM files.  
+-r/--clean                  Removes the SAM and BAM files but leaves the sorted BAM files.  
 
--p/--done                 Add an empty file to mark the directory as done.  
+-p/--done                   Add an empty file to mark the directory as done.  
 ``` 
 ## Utility scripts  
 Additional scripts to the pipeline that can be used to calculate Fst statistics and plot the results.  
