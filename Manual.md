@@ -112,9 +112,9 @@ Makes an interactive plot of either the ANGSD csv results or the VCFtools csv re
 
 ### Optional arguments:
 ```
--h/--help                 Show help message and exit.
-
--i/--inputfile <CSV>      Path to csv input file.
-
+-h/--help                 Show help message and exit.    
+                                  
+-i/--inputfile <CSV>      Path to csv input file.      
+                                    
 -g/--grep <string>        Name of contig name (in quotation marks) that you want to plot.
 ``` 
