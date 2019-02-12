@@ -21,7 +21,7 @@ This step includes annotating the results from the SNP calling in previous step,
 Optional step. This step will filter the vcf output from previous step and make a text summary, possibly viewed in excel or similar. 
 
 ## Utility scripts  
-There are currently two ways to calculate Fst statistics.   
+There are currently two ways to calculate Fst.   
 
 ### ANGSD  
 Using [ANGSD](https://github.com/ANGSD/angsd), a software useful for analysing low and medium depth of next generation sequencing data. This step uses BAM files from the SAMtools step as input and calculates genotype likelihood to use for the Fst statistics. The input BAM files can be GFF parsed using the gff and feature flag. The window size and step size is selected using flags. This script will give you a table and a csv file with the name of the contigs, midposition and the Fst value and a plot summarising the results. [Example.](https://github.com/topel-research-group/Pipeline_vilma/wiki/Examples)   
