@@ -7,7 +7,7 @@
 ## vilmas_pipeline  
 
 ### Usage  
-**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--sortbam SORTED BAMFILE] [--gff GFF] [--feature FEATURE] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
+**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--sortbam SORTED BAMFILE] [--gff GFF] [--feature FEATURE] [--contigsizes TXT/BED] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
 
 ### Description  
 A pipeline that performs bioinformatic analysis including SNP calling, effect prediction and GFF parsing of FASTQ or BAM files.  
@@ -31,6 +31,9 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 --gff <GFF>                 GFF file.  
 
 --feature <string>          Name of feature for GFF parser, e.g. --feature exon.  
+
+--contigsizes               The chrom/contig sizes file should be tab delimited and 
+                            structured as follows: <chromName><TAB><chromSize>  
  
 -t/--threads <int>          Number of threads. 
 
