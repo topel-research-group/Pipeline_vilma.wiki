@@ -47,7 +47,7 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 -p/--done                   Add an empty file to mark the directory as done.  
 ``` 
 ## Utility scripts  
-Additional scripts to the pipeline that can be used to calculate Fst statistics and plot the results.  
+Additional scripts to the pipeline that can be used to calculate Fst and plot the results.  
 
 ## angsd_fst    
 
@@ -95,7 +95,7 @@ Fst statistics using VCFtools **--weir-fst-pop** takes vcf files from the SnpEff
 
 --feature <string>        Name of GFF feature if GFF parser was used in previous 
                           step and you want to specifically calculate 
-                          Fst statistics on the parsed vcf files.  
+                          Fst on the parsed vcf files.  
 
 -w/--window <int>         Size of window.  
 
