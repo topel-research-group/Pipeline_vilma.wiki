@@ -32,7 +32,7 @@ A pipeline that performs bioinformatic analysis including SNP calling, effect pr
 
 --feature <string>          Name of feature for GFF parser, e.g. --feature exon.  
 
---contigsizes               The chrom/contig sizes file should be tab delimited and 
+--contigsizes <FILE>        The chrom/contig sizes file should be tab delimited and 
                             structured as follows: <chromName><TAB><chromSize>  
  
 -t/--threads <int>          Number of threads. 
