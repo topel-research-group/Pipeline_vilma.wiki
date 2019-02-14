@@ -7,7 +7,7 @@
 ## vilmas_pipeline  
 
 ### Usage  
-**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--sortbam SORTED BAMFILE] [--gff GFF] [--feature FEATURE] [--contigsizes TXT/BED] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
+**vilmas_pipeline** [--ref REF] [--forward FASTQ FILE] [--reverse FASTQ FILE] [--bamfile BAMFILE] [--sortbam SORTED BAMFILE] [--gff GFF] [--feature FEATURE] [--contigsizes FILE] [-t THREADS] [--snpeff] [--snpsift] [--clean] [--done]  
 
 ### Description  
 A pipeline that performs bioinformatic analysis including SNP calling, effect prediction and GFF parsing of FASTQ or BAM files.  
